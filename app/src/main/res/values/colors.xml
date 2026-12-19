@@ -1,0 +1,10 @@
+<resources>
+    <color name="gf_black">#000000</color>
+    <color name="gf_surface">#121212</color>
+    <color name="gf_card">#1A1A1A</color>
+    <color name="gf_red">#E50914</color>
+    <color name="gf_white">#FFFFFF</color>
+    <color name="gf_muted">#9E9E9E</color>
+    <color name="gf_green">#2ECC71</color>
+    <color name="gf_yellow">#F1C40F</color>
+</resources>

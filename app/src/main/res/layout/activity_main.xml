@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gf_black"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GAMING FIX"
+            android:textColor="@color/gf_white"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PAINEL DE CONTROLE"
+            android:textColor="@color/gf_red"
+            android:textSize="12sp"
+            android:letterSpacing="0.3"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ROOT ACCESS -->
+        <LinearLayout style="@style/Widget.GF.Card">
+            <TextView style="@style/Widget.GF.CardTitle" android:text="ROOT ACCESS" />
+            <TextView android:id="@+id/txtRoot" style="@style/Widget.GF.Line" />
+            <TextView android:id="@+id/txtMagisk" style="@style/Widget.GF.Line" />
+            <TextView android:id="@+id/txtShizuku" style="@style/Widget.GF.Line" />
+            <TextView android:id="@+id/txtCompat" style="@style/Widget.GF.Line" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRoot"
+                style="@style/Widget.GF.Button"
+                android:text="SOLICITAR ROOT" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShizuku"
+                style="@style/Widget.GF.Button"
+                android:text="SOLICITAR SHIZUKU" />
+        </LinearLayout>
+
+        <!-- DISPOSITIVO -->
+        <LinearLayout style="@style/Widget.GF.Card">
+            <TextView style="@style/Widget.GF.CardTitle" android:text="DISPOSITIVO" />
+            <TextView android:id="@+id/txtDevice" style="@style/Widget.GF.Line" />
+        </LinearLayout>
+
+        <!-- STATUS EM TEMPO REAL -->
+        <LinearLayout style="@style/Widget.GF.Card">
+            <TextView style="@style/Widget.GF.CardTitle" android:text="STATUS" />
+            <TextView android:id="@+id/txtStatus" style="@style/Widget.GF.Line" />
+        </LinearLayout>
+
+        <!-- AÇÕES -->
+        <LinearLayout style="@style/Widget.GF.Card">
+            <TextView style="@style/Widget.GF.CardTitle" android:text="AÇÕES" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenGame"
+                style="@style/Widget.GF.Button"
+                android:text="ABRIR FREE FIRE" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRefresh"
+                style="@style/Widget.GF.Button"
+                android:text="ATUALIZAR STATUS" />
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.GF.Button"
+                android:enabled="false"
+                android:text="AUTO BOOST (ETAPA 2)" />
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.GF.Button"
+                android:enabled="false"
+                android:text="RESTAURAR ORIGINAL (ETAPA 2)" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
